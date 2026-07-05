@@ -1,0 +1,384 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Documents\\solutions\\University System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Models\\Enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Models\\Department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Models\\Course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\UniversityContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Models\\UniversityContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Migrations\\20260705122015_InitialUniversityCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Migrations\\20260705122015_InitialUniversityCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705120038_RenameOrderItemsToOrderProducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705114802_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\E-Commerce System\\E-Commerce System.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:E-Commerce System\\E-Commerce System.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\E-Commerce System\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:E-Commerce System\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\ECommerceContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\University System.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\University System.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\OrderProduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\E-Commerce System.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Models\\Instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:University System\\Models\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260705122015_InitialUniversityCreate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Migrations\\20260705122015_InitialUniversityCreate.cs",
+              "RelativeDocumentMoniker": "University System\\Migrations\\20260705122015_InitialUniversityCreate.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Migrations\\20260705122015_InitialUniversityCreate.cs",
+              "RelativeToolTip": "University System\\Migrations\\20260705122015_InitialUniversityCreate.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T12:20:15.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UniversityContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\UniversityContext.cs",
+              "RelativeDocumentMoniker": "University System\\Models\\UniversityContext.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\UniversityContext.cs",
+              "RelativeToolTip": "University System\\Models\\UniversityContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T12:15:59.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "University System\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Course.cs",
+              "RelativeToolTip": "University System\\Models\\Course.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:42:05.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "University System\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Department.cs",
+              "RelativeToolTip": "University System\\Models\\Department.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:29:56.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "University System\\Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Enrollment.cs",
+              "RelativeToolTip": "University System\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:51:59.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ECommerceContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\ECommerceContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\ECommerceContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\ECommerceContext.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\ECommerceContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA5wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:44:01.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260705120038_RenameOrderItemsToOrderProducts.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705120038_RenameOrderItemsToOrderProducts.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705120038_RenameOrderItemsToOrderProducts.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705120038_RenameOrderItemsToOrderProducts.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705120038_RenameOrderItemsToOrderProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T12:00:39.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "University System.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\University System.csproj",
+              "RelativeDocumentMoniker": "University System\\University System.csproj",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\University System.csproj",
+              "RelativeToolTip": "University System\\University System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-05T09:34:22.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Program.cs",
+              "RelativeDocumentMoniker": "University System\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Program.cs",
+              "RelativeToolTip": "University System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:01:32.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260705114802_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705114802_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705114802_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705114802_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Migrations\\20260705114802_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:48:04.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:39:31.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderProduct.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\OrderProduct.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\OrderProduct.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\OrderProduct.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\OrderProduct.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T11:05:34.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\User.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\User.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\User.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA5wDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:46:04.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Review.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Review.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA5wCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:46:02.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Product.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Product.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:58:12.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Order.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Order.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:45:59.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Category.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\Models\\Category.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T10:45:56.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "E-Commerce System.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\E-Commerce System.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\E-Commerce System.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\E-Commerce System.csproj",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\University System ERD \u0026 Models\\E-Commerce System\\E-Commerce System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-05T10:41:50.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "E-Commerce System.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\E-Commerce System\\E-Commerce System.csproj",
+              "RelativeDocumentMoniker": "E-Commerce System\\E-Commerce System.csproj",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\E-Commerce System\\E-Commerce System.csproj",
+              "RelativeToolTip": "E-Commerce System\\E-Commerce System.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-05T08:55:06.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\E-Commerce System\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "E-Commerce System\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\E-Commerce System\\Models\\Category.cs",
+              "RelativeToolTip": "E-Commerce System\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-05T08:50:29.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Instructor.cs",
+              "RelativeDocumentMoniker": "University System\\Models\\Instructor.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Instructor.cs",
+              "RelativeToolTip": "University System\\Models\\Instructor.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:19:26.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "University System\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\solutions\\University System\\University System\\Models\\Student.cs",
+              "RelativeToolTip": "University System\\Models\\Student.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAABQwCYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T07:03:54.232Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 332,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
